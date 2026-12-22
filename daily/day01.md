@@ -189,24 +189,36 @@ flowchart LR
 ---
  
 ## 9. The whole day in one cricket table
- 
-| Concept | 🏏 Cricket |
-|---|---|
-| AI | Team management with a rulebook |
-| Machine Learning | A coach studying scorecards (you choose the stats) |
-| Deep Learning | Video analysis finding patterns by itself |
-| Generative AI | A commentator creating new lines |
-| LLM weights | The commentator's memory of all commentary heard |
-| Next-token prediction | "…all the way for **SIX**" |
-| Pre-training | 20 years of listening |
-| Base model | Answers a question with more quiz questions |
-| Fine-tuning | Trained as a post-match presenter |
-| RLHF | The producer keeps the better take |
-| Context window | What he remembers of *this* match |
-| Hallucination | A confident, wrong stat |
-| Chatbot | The commentator: talks |
-| AI agent | The captain: acts in a loop, uses DRS (tools), plays to win (goal) |
- 
+
+| Concept | What it actually is (one line) | 🏏 Cricket |
+|---|---|---|
+| Artificial Intelligence | Any machine doing a task that normally needs human intelligence, including fixed rules written by people. | Team management with a rulebook |
+| Machine Learning | Systems that learn patterns from data, where humans decide which features to look at. | A coach studying scorecards (you choose the stats) |
+| Deep Learning | Machine learning with large neural networks that discover the features by themselves. | Video analysis finding patterns by itself |
+| Neural network | Layers of connected maths functions whose weights are adjusted during training to recognise patterns. | The analyst's brain wiring that gets sharper with every match watched |
+| Feature engineering | Choosing and building the input columns a model learns from. | Deciding which stats go on the coach's sheet |
+| Generative AI | Deep learning that creates new content such as text, images or code. | A commentator creating new lines |
+| Large Language Model (LLM) | A huge neural network trained on text to predict and generate language. | The commentator himself |
+| Parameters / weights | The billions of learned numbers that hold everything the model knows. | The commentator's memory of all commentary heard |
+| Run file | The small program that does the maths on the weights to produce text. | The commentator's voice |
+| Token | A small piece of a word; the unit an LLM reads and writes. | One word of commentary at a time |
+| Next-token prediction | The LLM's core job: predict the most likely next token, add it, repeat. | "…all the way for **SIX**" |
+| Sampling | Picking the next token with some randomness, so the same question can get different answers. | Same moment, slightly different words each time |
+| Pre-training | Training on huge amounts of internet text by guessing the next word, which creates a base model. | 20 years of listening |
+| Base model | The output of pre-training: a document completer, not an assistant. | Answers a question with more quiz questions |
+| Fine-tuning (instruction tuning) | Further training on high-quality question → answer examples so the model behaves like an assistant. | Trained as a post-match presenter |
+| RLHF | Reinforcement Learning from Human Feedback: humans pick the better of two answers and the model learns those preferences. | The producer keeps the better take |
+| Assistant model | A model after fine-tuning and RLHF that follows instructions and answers questions. | The finished post-match presenter |
+| Context window | The maximum number of tokens a model can see in one request: its working memory. | What he remembers of *this* match |
+| Hallucination | A confident answer that sounds right but is false, because the model generates plausible text, not verified facts. | A confident, wrong stat |
+| LLM OS | Karpathy's analogy: the LLM is the CPU, the context window is RAM, tools are peripherals, documents are the disk. | The commentator is the brain of the whole broadcast setup |
+| Closed model | A model whose weights are private; you use it only through the provider's API (GPT, Gemini, Claude). | Hiring a star commentator through his agency |
+| Open-weight model | A model whose weights you can download and run yourself (Llama, Gemma, Mistral). | Training your own commentator from a free academy |
+| Chatbot | An LLM app that takes a question and returns one answer; the user takes any action. | The commentator: talks |
+| Tool | An external capability the model can call, such as search, a calculator, an API or a database. | DRS, the analyst's laptop |
+| AI agent | An LLM that uses tools in a loop (think → act → observe → repeat) to reach a goal. | The captain: acts in a loop, uses DRS (tools), plays to win (goal) |
+| Agent formula | Agent = Model (brain) + Tools (hands) + Orchestration (the loop) + Goal. | Captain + DRS + over-by-over decisions + winning the match |
+
 ---
  
 ## 10. Interview questions
