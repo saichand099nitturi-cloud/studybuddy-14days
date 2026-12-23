@@ -12,16 +12,22 @@ I explain every concept in this challenge with one running **cricket** analogy, 
 ---
  
 ## Contents
-1. [The four circles: AI ⊃ ML ⊃ DL ⊃ GenAI](#1-the-four-circles-ai--ml--dl--genai)
-2. [What an LLM physically is: two files](#2-what-an-llm-physically-is-two-files)
-3. [What an LLM does: next-token prediction](#3-what-an-llm-does-next-token-prediction)
-4. [How LLMs are trained: three stages](#4-how-llms-are-trained-three-stages)
-5. [Base model vs assistant model](#5-base-model-vs-assistant-model)
-6. [Limits: context window and hallucination](#6-limits-context-window-and-hallucination)
-7. [Chatbot vs AI agent](#7-chatbot-vs-ai-agent)
-8. [Open vs closed models: a short history](#8-open-vs-closed-models-a-short-history)
-9. [The whole day in one cricket table](#9-the-whole-day-in-one-cricket-table)
-10. [Interview questions](#10-interview-questions)
+- [Day 01 – What is an AI Agent? AI vs ML vs DL vs GenAI](#day-01--what-is-an-ai-agent-ai-vs-ml-vs-dl-vs-genai)
+  - [Contents](#contents)
+  - [1. The four circles: AI ⊃ ML ⊃ DL ⊃ GenAI](#1-the-four-circles-ai--ml--dl--genai)
+  - [2. What an LLM physically is: two files](#2-what-an-llm-physically-is-two-files)
+  - [3. What an LLM does: next-token prediction](#3-what-an-llm-does-next-token-prediction)
+  - [4. How LLMs are trained: three stages](#4-how-llms-are-trained-three-stages)
+  - [5. Base model vs assistant model](#5-base-model-vs-assistant-model)
+  - [6. Limits: context window and hallucination](#6-limits-context-window-and-hallucination)
+    - [Context window = working memory](#context-window--working-memory)
+    - [Hallucination = confident and wrong](#hallucination--confident-and-wrong)
+    - [Karpathy's "LLM OS" analogy](#karpathys-llm-os-analogy)
+  - [7. Chatbot vs AI agent](#7-chatbot-vs-ai-agent)
+  - [8. Open vs closed models: a short history](#8-open-vs-closed-models-a-short-history)
+  - [9. The whole day in one cricket table](#9-the-whole-day-in-one-cricket-table)
+  - [10. Interview questions](#10-interview-questions)
+  - [Resources](#resources)
  
 ---
  
