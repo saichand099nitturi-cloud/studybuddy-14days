@@ -16,6 +16,8 @@ Every concept is explained with one running **cricket** analogy:
 | Day | Topic | Notes |
 |---|---|---|
 | 1 | What is an AI agent? AI vs ML vs DL vs GenAI | [day01](daily/day01.md) |
+| 2 | Set up and make your first LLM call | [day02](daily/day02.md) |
+| 3 | Open and closed models: Groq vs Ollama | [day03](daily/day03.md) |
 
 ## Repo layout
 ```
